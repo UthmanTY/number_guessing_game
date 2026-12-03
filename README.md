@@ -4,26 +4,25 @@ A command-line number guessing game written in Python. The player chooses a diff
 
 ## Features
 
-* Three difficulty levels:
-
-  * **Easy:** numbers from 1–50, 10 attempts
-  * **Medium:** numbers from 1–100, 7 attempts
-  * **Hard:** numbers from 1–200, 5 attempts
-* Random secret number generation
-* Input validation for invalid and out-of-range guesses
-* Feedback when a guess is too high or too low
-* Attempt tracking
-* Score calculation
-* Replay option
-* Handles invalid difficulty and replay choices without crashing
+- Three difficulty levels:
+  - **Easy:** Numbers from 1–50, 10 attempts.
+  - **Medium:** Numbers from 1–100, 7 attempts.
+  - **Hard:** Numbers from 1–200, 5 attempts.
+- Random secret number generation.
+- Input validation for invalid and out-of-range guesses.
+- Feedback when a guess is too high or too low.
+- Attempt tracking.
+- Score calculation.
+- Replay option.
+- Handles invalid difficulty and replay choices without crashing.
 
 ## Difficulty Levels
 
 | Difficulty | Number Range | Attempts | Score Multiplier |
-| ---------- | ------------ | -------- | ---------------- |
-| Easy       | 1–50         | 10       | 1×               |
-| Medium     | 1–100        | 7        | 2×               |
-| Hard       | 1–200        | 5        | 3×               |
+|---|---|---:|---:|
+| Easy | 1–50 | 10 | 1× |
+| Medium | 1–100 | 7 | 2× |
+| Hard | 1–200 | 5 | 3× |
 
 ## Scoring
 
@@ -42,7 +41,7 @@ For example, if a player chooses Easy and wins on their 5th attempt:
 ## Project Structure
 
 ```text
-smart-number-guessing-game/
+number_guessing_game/
 │
 ├── game.py
 ├── utils.py
@@ -53,33 +52,40 @@ smart-number-guessing-game/
 
 Contains the main game logic, including:
 
-* Starting the game
-* Selecting difficulty
-* Generating the secret number
-* Running the guessing loop
-* Tracking the player's attempts
-* Determining whether the player wins or loses
-* Calculating and displaying the score
-* Asking whether the player wants to play again
+- Difficulty level configuration.
+- Difficulty selection.
+- Random secret number generation.
+- Running the guessing loop.
+- Tracking the player's attempts.
+- Determining whether the player wins or loses.
+- Calculating and displaying the score.
+- Managing the replay option.
+- Controlling program execution through the `main()` function and `if __name__ == "__main__":` guard.
 
 ### `utils.py`
 
-Contains:
+Contains reusable utility functions for:
 
-* Difficulty constants
-* Attempt limits
-* Score multipliers
-* Input validation
-* Difficulty selection
-* Score calculation
+- Validating user input and ensuring guesses fall within the selected number range.
+- Calculating the player's score based on attempts used and difficulty multiplier.
 
 ## Requirements
 
-* Python 3
+- Python 3
 
 ## How to Run
 
-Open a terminal in the project directory and run:
+Make sure Python 3 is installed.
+
+Open a terminal in the project directory and run the appropriate command.
+
+**Windows (PowerShell):**
+
+```powershell
+py game.py
+```
+
+**Linux/macOS:**
 
 ```bash
 python3 game.py
@@ -89,10 +95,9 @@ python3 game.py
 
 1. Start the program.
 2. Choose a difficulty:
-
-   * `1` for Easy
-   * `2` for Medium
-   * `3` for Hard
+   - `1` for Easy.
+   - `2` for Medium.
+   - `3` for Hard.
 3. Enter a number within the selected range.
 4. Use the feedback to narrow down the secret number.
 5. Continue until you guess correctly or run out of attempts.
@@ -103,29 +108,28 @@ python3 game.py
 
 This project demonstrates the use of:
 
-* Variables
-* Constants
-* Data types
-* User input and output
-* Conditional statements
-* `while` loops
-* `if / elif / else`
-* Functions
-* Function parameters and return values
-* Exception handling with `try` and `except`
-* The `random` module
-* Boolean variables
-* Arithmetic operations
-* Modular program structure
-* Importing functions from another Python file
+- Variables and constants.
+- Data types.
+- User input and output.
+- Conditional statements (`if`, `elif`, and `else`).
+- `while` loops.
+- Functions, parameters, and return values.
+- Exception handling with `try` and `except`.
+- The `random` module.
+- Boolean variables.
+- Arithmetic operations.
+- Modular program structure.
+- Importing functions from another Python file.
+- The `main()` function as the program's entry point.
+- The `if __name__ == "__main__":` guard for controlling module execution.
 
 ## Future Improvements
 
 Possible extensions for the project include:
 
-* Leaderboard for storing high scores
-* Odd/even hints
-* Hot/cold feedback based on distance from the secret number
-* Two-player mode
-* Difficulty selection with more levels
-* Persistent score storage
+- Leaderboard for storing high scores.
+- Odd/even hints.
+- Hot/cold feedback based on distance from the secret number.
+- Two-player mode.
+- Additional difficulty levels.
+- Persistent score storage.
